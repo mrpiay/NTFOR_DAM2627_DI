@@ -1,6 +1,6 @@
 # DI · Preguntas de práctica de la 1ª evaluación
 
-Cien preguntas para practicar, sin las respuestas.
+Ciento cinco preguntas para practicar, sin las respuestas.
 
 - **Verdadero o falso** (1 punto): se marca V o F. Cada acierto suma 1 punto, cada error resta 0,5 y una pregunta en blanco vale 0. Los errores solo restan dentro de esta parte, que nunca baja de 0: no quitan puntos de unir pares ni del resto del examen. Conviene contestar aunque haya dudas: compensa en cuanto se acierta más de una de cada tres veces.
 - **Unir pares** (1 punto): cada elemento de la izquierda va con uno de la derecha. La derecha tiene una opción de más, que no va con ninguno. Cada pareja bien unida vale 0,25, y las mal unidas no restan.
@@ -776,3 +776,39 @@ categoria = CATEGORIAS[(CATEGORIAS.index(categoria) + 1) % len(CATEGORIAS)]
 | | | e | De regresión |
 
 1 → ☐ &nbsp;&nbsp;&nbsp; 2 → ☐ &nbsp;&nbsp;&nbsp; 3 → ☐ &nbsp;&nbsp;&nbsp; 4 → ☐
+
+**101.** Une cada librería o herramienta con lo que la describe.
+
+| | Librería o herramienta | | Qué es |
+|---|---|---|---|
+| 1 | Qt | a | Una versión de Qt para Python, de otra empresa, con licencia GPL o comercial |
+| 2 | PySide6 | b | Viene ya con Python y es sencilla, pero no tiene un editor visual oficial |
+| 3 | PyQt6 | c | Un framework, escrito en C++, para crear interfaces gráficas multiplataforma |
+| 4 | Tkinter | d | La versión oficial de Qt para Python, de The Qt Company, con licencia LGPL |
+| | | e | El editor visual que guarda el diseño de la ventana en un archivo `.ui` |
+
+1 → ☐ &nbsp;&nbsp;&nbsp; 2 → ☐ &nbsp;&nbsp;&nbsp; 3 → ☐ &nbsp;&nbsp;&nbsp; 4 → ☐
+
+**102.** El ejecutable que crea `pyinstaller --onefile --windowed main.py` en Windows se puede abrir en otro equipo con Windows que no tiene Python instalado.
+
+**V** ☐ &nbsp;&nbsp;&nbsp; **F** ☐
+
+**103.** La hoja de estilo tiene la regla `#boton_eliminar { background-color: red; }` y se aplica con `self.setStyleSheet(estilos.ESTILO)` en la ventana. Aunque nunca se llame a `setObjectName("boton_eliminar")`, el botón sale rojo, porque la variable se llama `self.boton_eliminar`.
+
+**V** ☐ &nbsp;&nbsp;&nbsp; **F** ☐
+
+**104.** Con la regla `#boton_eliminar:disabled { background-color: lightcoral; }`, el botón se ve rojo claro mientras está desactivado y, al activarlo con `setEnabled(True)`, vuelve al color de la regla `#boton_eliminar`, sin más código.
+
+**V** ☐ &nbsp;&nbsp;&nbsp; **F** ☐
+
+**105.** Con este código, `eliminar_tarea`, el slot del botón «Eliminar», puede usar `self.lista.selectedItems()[0]` sin comprobar antes si hay alguna fila seleccionada, y nunca da un `IndexError`. Al cargar la lista, también se llama a `actualizar_boton_eliminar()`.
+
+```python
+self.lista.itemSelectionChanged.connect(self.actualizar_boton_eliminar)
+
+def actualizar_boton_eliminar(self):
+    hay_seleccion = len(self.lista.selectedItems()) > 0
+    self.boton_eliminar.setEnabled(hay_seleccion)
+```
+
+**V** ☐ &nbsp;&nbsp;&nbsp; **F** ☐

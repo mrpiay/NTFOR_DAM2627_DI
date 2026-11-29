@@ -1,6 +1,6 @@
 # Repaso · UD1 y UD2
 
-Repaso de lo que se trabajó con Julia en las tareas de Teams («Wireframe», «Accesibilidad», «TRABAJO UD1» y «Bloc Notas») y vuelve a entrar en la P1: prototipos, auditoría de accesibilidad, rediseño y la ventana principal de una aplicación. Lo que se explica en los apuntes de la semana del 2 al 6 solo se menciona aquí, con su enlace.
+Repaso de lo que se trabajó con Julia en las tareas de Teams («Wireframe», «Accesibilidad», «TRABAJO UD1» y «Bloc Notas») y vuelve a entrar en el examen final (F): prototipos, auditoría de accesibilidad, rediseño y la ventana principal de una aplicación. Lo que se explica en los apuntes de la semana del 2 al 6 solo se menciona aquí, con su enlace.
 
 ---
 

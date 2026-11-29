@@ -1,6 +1,6 @@
 # DI · Preguntas de práctica de la 1ª evaluación
 
-Cien preguntas para practicar, con la respuesta correcta marcada y una breve explicación. Al final, unos apuntes explican con ejemplos los temas en los que se apoyan muchas respuestas.
+Ciento cinco preguntas para practicar, con la respuesta correcta marcada y una breve explicación. Al final, unos apuntes explican con ejemplos los temas en los que se apoyan muchas respuestas.
 
 - **Verdadero o falso** (1 punto): se marca V o F. Cada acierto suma 1 punto, cada error resta 0,5 y una pregunta en blanco vale 0. Los errores solo restan dentro de esta parte, que nunca baja de 0: no quitan puntos de unir pares ni del resto del examen. Conviene contestar aunque haya dudas: compensa en cuanto se acierta más de una de cada tres veces.
 - **Unir pares** (1 punto): cada elemento de la izquierda va con uno de la derecha. La derecha tiene una opción de más, que no va con ninguno. Cada pareja bien unida vale 0,25, y las mal unidas no restan.
@@ -977,6 +977,52 @@ categoria = CATEGORIAS[(CATEGORIAS.index(categoria) + 1) % len(CATEGORIAS)]
 
 *Por qué:* El tipo depende de **qué** se comprueba: una pieza sola (unitaria), varias piezas juntas (integración), que lo que funcionaba sigue funcionando tras un cambio (regresión) o que las personas consiguen usarla (usabilidad). *(Apunte 17.)*
 
+**101.** Une cada librería o herramienta con lo que la describe.
+
+| | Librería o herramienta | | Qué es |
+|---|---|---|---|
+| 1 | Qt | a | Una versión de Qt para Python, de otra empresa, con licencia GPL o comercial |
+| 2 | PySide6 | b | Viene ya con Python y es sencilla, pero no tiene un editor visual oficial |
+| 3 | PyQt6 | c | Un framework, escrito en C++, para crear interfaces gráficas multiplataforma |
+| 4 | Tkinter | d | La versión oficial de Qt para Python, de The Qt Company, con licencia LGPL |
+| | | e | El editor visual que guarda el diseño de la ventana en un archivo `.ui` |
+
+1 → **c** &nbsp;&nbsp;&nbsp; 2 → **d** &nbsp;&nbsp;&nbsp; 3 → **a** &nbsp;&nbsp;&nbsp; 4 → **b**
+
+*Por qué:* **PySide6** y **PyQt6** dan acceso a las mismas clases de **Qt**; lo que más las distingue es la **licencia**: LGPL la oficial, GPL o comercial la otra. **Tkinter** es la más sencilla, pero sin editor visual oficial. La e es **Qt Designer**, que no está a la izquierda. *(Apunte 4.)*
+
+**102.** El ejecutable que crea `pyinstaller --onefile --windowed main.py` en Windows se puede abrir en otro equipo con Windows que no tiene Python instalado.
+
+**V** ☒ &nbsp;&nbsp;&nbsp; **F** ☐
+
+*Por qué:* **PyInstaller** reúne el código, las librerías que usa (PySide6 y Qt) y una **copia del intérprete de Python**: quien usa la aplicación no necesita tener Python. `--onefile` lo junta todo en un solo `.exe`, y `--windowed` evita que se abra una consola detrás de la ventana. *(Apunte 4.)*
+
+**103.** La hoja de estilo tiene la regla `#boton_eliminar { background-color: red; }` y se aplica con `self.setStyleSheet(estilos.ESTILO)` en la ventana. Aunque nunca se llame a `setObjectName("boton_eliminar")`, el botón sale rojo, porque la variable se llama `self.boton_eliminar`.
+
+**V** ☐ &nbsp;&nbsp;&nbsp; **F** ☒
+
+*Por qué:* El `#` de la regla busca el **nombre de objeto** (`objectName`), que es para Qt y se pone con `setObjectName`. El nombre de la variable es para Python, y Qt no lo conoce. Sin `setObjectName`, la regla no encuentra ningún control y el botón sale con su color de siempre. *(Apunte 8.)*
+
+**104.** Con la regla `#boton_eliminar:disabled { background-color: lightcoral; }`, el botón se ve rojo claro mientras está desactivado y, al activarlo con `setEnabled(True)`, vuelve al color de la regla `#boton_eliminar`, sin más código.
+
+**V** ☒ &nbsp;&nbsp;&nbsp; **F** ☐
+
+*Por qué:* `:disabled` es un **estado**: la regla solo vale mientras el control está desactivado. El aspecto cambia solo, cada vez que `setEnabled` lo activa o lo desactiva. *(Apunte 8.)*
+
+**105.** Con este código, `eliminar_tarea`, el slot del botón «Eliminar», puede usar `self.lista.selectedItems()[0]` sin comprobar antes si hay alguna fila seleccionada, y nunca da un `IndexError`. Al cargar la lista, también se llama a `actualizar_boton_eliminar()`.
+
+```python
+self.lista.itemSelectionChanged.connect(self.actualizar_boton_eliminar)
+
+def actualizar_boton_eliminar(self):
+    hay_seleccion = len(self.lista.selectedItems()) > 0
+    self.boton_eliminar.setEnabled(hay_seleccion)
+```
+
+**V** ☒ &nbsp;&nbsp;&nbsp; **F** ☐
+
+*Por qué:* La lista emite **`itemSelectionChanged`** cada vez que cambia la selección, y el botón se activa solo si hay alguna fila seleccionada. Como un botón desactivado no se puede pulsar, `eliminar_tarea` solo se ejecuta cuando la hay. Es **prevención de errores**: desactivar lo que no se puede hacer, en lugar de dejarlo pulsar y mostrar un error. *(Apunte 12.)*
+
 ---
 
 ## Apuntes para entender las respuestas
@@ -1072,6 +1118,8 @@ Las dos tienen las mismas clases de Qt; lo que más las distingue es la licencia
 Un caso típico: ayer se instaló PySide6 y la aplicación funcionaba. Hoy, en una terminal nueva, `python main.py` dice que no encuentra el módulo `PySide6`. No se ha borrado nada: la terminal nueva no tiene el entorno activado, y `python` es el del sistema, que no tiene PySide6. Se activa el entorno y vuelve a funcionar.
 
 **`requirements.txt`** lista las librerías del proyecto. Con `pip install -r requirements.txt`, otro equipo **reproduce** el mismo entorno.
+
+**Repartir la aplicación.** Para usarla en otro equipo, se puede llevar el código con su `requirements.txt`, pero entonces hace falta Python. Con **PyInstaller** se crea un **ejecutable**: `pyinstaller --windowed main.py` deja una carpeta con el `.exe`, y con `--onefile`, un solo `.exe`. Lleva dentro el código, las librerías que usa (PySide6 y Qt) y una copia del intérprete de Python, así que funciona en un equipo **sin Python instalado**. `--windowed` evita que se abra una consola detrás de la ventana.
 
 ### 5. Cómo arranca una aplicación con ventanas y por qué una ventana puede desaparecer
 
@@ -1438,7 +1486,7 @@ def cargar_filas(self):
 - `clear()` vacía la lista antes de volver a llenarla. Sin él, las filas que ya estaban seguirían y debajo se cargarían todas otra vez: se verían repetidas, aunque en la base de datos no hay nada repetido. La repetición estaría solo en la **vista**.
 - Cada fila guarda su `id` con `setData` en un **rol** que no se ve, `UserRole`; el texto va en el rol que se ve. Para eliminar, se recupera con `data(UserRole)`. El texto no sirve, porque puede haber dos registros con el mismo texto: hace falta el **identificador único**, la clave primaria.
 
-**Sin selección, lista vacía.** `selectedItems()` devuelve la lista de filas seleccionadas. Si no hay ninguna, es una lista vacía, y `selectedItems()[0]` da un **`IndexError`**: una lista vacía no tiene elemento 0. Por eso el botón «Eliminar» se desactiva mientras no haya selección (**prevención de errores**).
+**Sin selección, lista vacía.** `selectedItems()` devuelve la lista de filas seleccionadas. Si no hay ninguna, es una lista vacía, y `selectedItems()[0]` da un **`IndexError`**: una lista vacía no tiene elemento 0. Por eso el botón «Eliminar» se desactiva mientras no haya selección (**prevención de errores**). Para que se active y se desactive solo, la señal **`itemSelectionChanged`** de la lista, que se emite cada vez que cambia la selección, se conecta con un método que hace `self.boton_eliminar.setEnabled(len(self.lista.selectedItems()) > 0)`.
 
 **Un modelo para los cálculos.** Si la aplicación calcula algo (medias, notas ponderadas), esos cálculos van en una capa aparte, sin widgets ni SQL. Así se pueden **probar** sin abrir ninguna ventana (apunte 17).
 
