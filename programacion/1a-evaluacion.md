@@ -130,7 +130,7 @@ La autoevaluación (R) se hace una sola vez, la semana del examen final, con la 
 | [9–13 nov](../2026_11_09-13)<br>[apuntes](../2026_11_09-13/apuntes) · [actividades](../2026_11_09-13/actividades) | UD1 · Pruebas de usabilidad y accesibilidad<br>UD3 · Componente reutilizable: propiedades, señales, pruebas, persistencia, documentación y empaquetado<br>UD4 · Interfaces naturales: reflexión (paso 8 del BugTracker) | A2 (6,7 %), C2 | — |
 | [16–20 nov](../2026_11_16-20)<br>[apuntes](../2026_11_16-20/apuntes) · [actividades](../2026_11_16-20/actividades) | UD2 · Datos: contar las incidencias por estado con SQL (GROUP BY) y mostrarlo en la ventana<br>UD3 · El componente en Qt Designer (Promote to)<br>UD4 · Tipos de interfaces naturales y herramientas de aprendizaje automático: la teoría<br>UD4 · Gestos de la mano en el BugTracker (MediaPipe); la voz, en teoría<br>UD4 · Detección del cuerpo y realidad aumentada: la teoría<br>UD4 · Manual de usuario y pruebas de integración y de regresión: la teoría | A3 (6,7 %), C3 | — |
 | [23–27 nov](../2026_11_23-27)<br>[actividades](../2026_11_23-27/actividades) | Repaso y consolidación: ValoraDI, explorada; MiniDI, la primera aplicación hecha desde cero, línea a línea; y TodoDI, que la convierte paso a paso en una lista de tareas (un botón, la lista, SQLite, eliminar, una hoja de estilo y la inyección SQL) | — | — |
-| 30 nov–4 dic | Repaso (mar 1 y jue 3) | — | **P1** (29,7 %), mié 2 dic |
+| [30 nov–4 dic](../2026_11_30-12_04)<br>[actividades](../2026_11_30-12_04/actividades) | Repaso (mar 1 y jue 3) | — | **P1** (29,7 %), mié 2 dic |
 | 7–11 dic | Repaso (mié 9) | R (10 %) | **F** (30 %), jue 10 dic |
 | 14–18 dic | UD5 · Generación de informes | Cierre de la 1ª evaluación · jue 17 | — |
 
