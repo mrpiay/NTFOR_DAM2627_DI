@@ -6,7 +6,7 @@ Semana del examen parcial **P1**, el miércoles 2, en papel, con todo lo de la 1
 |---|---|
 | Martes 1 | [1. El simulacro](#1-el-simulacro) y [2. El banco de preguntas](#2-el-banco-de-preguntas) |
 | Miércoles 2 (11:00 y 12:10) | Examen parcial **P1** |
-| Jueves 3 | [3. Terminar las actividades guiadas](#3-terminar-las-actividades-guiadas) |
+| Jueves 3 | [3. Terminar las actividades guiadas](#3-terminar-las-actividades-guiadas) y [4. ValoraDI, MiniDI y TodoDI](#4-valoradi-minidi-y-tododi) |
 
 ## 1. El simulacro
 
@@ -33,3 +33,11 @@ Las actividades guiadas (A) se califican una vez terminadas, en el ordenador de 
 | Actividad | Guía |
 |---|---|
 | A1–A3 · Proyecto «Mejora tu BugTracker» | [1.ª parte, pasos 0 a 4](../../2026_11_02-06/actividades/proyecto-DI.md), [2.ª parte, pasos 5 a 11](../../2026_11_09-13/actividades/proyecto-DI.md) y [3.ª parte, pasos 12 a 16](../../2026_11_16-20/actividades/proyecto-DI.md) |
+
+## 4. ValoraDI, MiniDI y TodoDI
+
+Las aplicaciones de la [semana del 23 al 27](../../2026_11_23-27/actividades), que repasan y consolidan la evaluación. Por orden:
+
+1. Terminar [ValoraDI](../../2026_11_23-27/actividades/guia-ValoraDI.md) siguiendo su guía y compararlo con el [proyecto terminado](../../2026_11_23-27/actividades/ValoraDI.zip).
+2. Con [MiniDI](../../2026_11_23-27/actividades/MiniDI.md), decir dónde va cada línea, para qué sirve y por qué.
+3. Hacer [TodoDI](../../2026_11_23-27/actividades/TodoDI) del paso 1 al 6 y compararlo con el [proyecto terminado](../../2026_11_23-27/actividades/TodoDI.zip).
