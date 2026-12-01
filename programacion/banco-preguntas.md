@@ -413,7 +413,7 @@ r.nota = 5
 
 **V** ☐ &nbsp;&nbsp;&nbsp; **F** ☐
 
-**56.** Desde la ventana, `self.buscador._caja.textChanged.connect(…)` es una buena forma de saber cuándo cambia la búsqueda, porque funciona.
+**56.** `self.buscador` es un componente propio, `Buscador`, con la señal `busquedaCambiada`, una `Signal(str)`, y `_caja` es el `QLineEdit` que tiene dentro; `self.filtrar` es un método de la ventana que recibe el texto, un `str`. Para saber cuándo cambia la búsqueda, la ventana usa `self.buscador._caja.textChanged.connect(self.filtrar)` en lugar de `self.buscador.busquedaCambiada.connect(self.filtrar)`. Las dos funcionan igual, así que el `Buscador` se puede cambiar por dentro sin que la ventana deje de funcionar.
 
 **V** ☐ &nbsp;&nbsp;&nbsp; **F** ☐
 

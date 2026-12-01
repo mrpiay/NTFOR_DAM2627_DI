@@ -523,11 +523,11 @@ r.nota = 5
 
 *Por qué:* Es un **componente reutilizable**: sus **propiedades**, **señales** y **métodos públicos** son lo que se usa desde fuera, y el interior no importa. *(Apunte 15.)*
 
-**56.** Desde la ventana, `self.buscador._caja.textChanged.connect(…)` es una buena forma de saber cuándo cambia la búsqueda, porque funciona.
+**56.** `self.buscador` es un componente propio, `Buscador`, con la señal `busquedaCambiada`, una `Signal(str)`, y `_caja` es el `QLineEdit` que tiene dentro; `self.filtrar` es un método de la ventana que recibe el texto, un `str`. Para saber cuándo cambia la búsqueda, la ventana usa `self.buscador._caja.textChanged.connect(self.filtrar)` en lugar de `self.buscador.busquedaCambiada.connect(self.filtrar)`. Las dos funcionan igual, así que el `Buscador` se puede cambiar por dentro sin que la ventana deje de funcionar.
 
 **V** ☐ &nbsp;&nbsp;&nbsp; **F** ☒
 
-*Por qué:* El `_` indica que es **interno**: se salta la API pública y rompe la **encapsulación**. Si una versión nueva del componente cambia `_caja`, da un `AttributeError`; con `busquedaCambiada`, no se notaría. *(Apunte 15.)*
+*Por qué:* Hoy funcionan igual, pero `_caja` es una parte **interna**: la ventana se salta la **API pública** y rompe la **encapsulación**. Si una versión nueva del componente cambia o renombra `_caja`, la ventana da un `AttributeError`; con `busquedaCambiada`, no notaría nada. *(Apunte 15.)*
 
 **57.** Une cada cosa que necesita la ventana con lo que usa del `Buscador`.
 
