@@ -21,7 +21,7 @@ El BugTracker de este módulo es una versión pequeña, de escritorio: una venta
 Así es la ventana, con el nombre de cada parte:
 
 ```
-┌─ BugTracker ────────────────────────────────────────────┐
+┌─ BugTracker ─────────────────────────────────────────────┐
 │ Archivo                                    ← menú        │
 │ [Nueva incidencia] [Guardar] [Eliminar]    ← barra de    │
 │                                              herramientas│
