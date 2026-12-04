@@ -69,7 +69,7 @@ Cómo se califica cada parte de la evaluación.
 
 ### Exámenes parciales (P) y examen final (F)
 
-En papel, con preguntas de dos tipos, de 1 punto cada una: verdadero o falso (cada acierto suma 1, cada error resta 0,5 y una pregunta en blanco vale 0; esta parte nunca baja de 0) y unir pares (0,25 por cada pareja bien unida; las mal unidas no restan). Los contenidos con más porcentaje tienen más preguntas, y la nota es proporcional a los puntos obtenidos. La rúbrica de cada examen se publica aquí antes del examen. Para practicar, hay un [simulacro del examen parcial (P1)](simulacro-P1-DI.md), con las respuestas debajo de cada pregunta. También hay un banco de preguntas de práctica, en el mismo formato: [sin las respuestas](banco-preguntas.md) y [con las respuestas](banco-preguntas-solucion.md), con una explicación de cada una y unos apuntes al final.
+En papel, con preguntas de dos tipos, de 1 punto cada una: verdadero o falso (cada acierto suma 1, cada error resta 0,5 y una pregunta en blanco vale 0; esta parte nunca baja de 0) y unir pares (0,25 por cada pareja bien unida; las mal unidas no restan). Los contenidos con más porcentaje tienen más preguntas, y la nota es proporcional a los puntos obtenidos. La rúbrica de cada examen se publica aquí antes del examen. Para practicar, hay un banco de preguntas en el mismo formato, que empieza con las 25 del examen parcial: [sin las respuestas](banco-preguntas.md) y [con las respuestas](banco-preguntas-solucion.md), con una explicación de cada una y unos apuntes al final.
 
 ### Actividades guiadas (A)
 

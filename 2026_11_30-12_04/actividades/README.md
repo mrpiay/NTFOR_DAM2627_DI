@@ -4,25 +4,19 @@ Semana del examen parcial **P1**, el miércoles 2, en papel, con todo lo de la 1
 
 | Cuándo | Qué se hace |
 |---|---|
-| Martes 1 | [1. El simulacro](#1-el-simulacro) y [2. El banco de preguntas](#2-el-banco-de-preguntas) |
+| Martes 1 | [1. El banco de preguntas](#1-el-banco-de-preguntas) |
 | Miércoles 2 (11:00 y 12:10) | Examen parcial **P1** |
-| Jueves 3 | [3. Terminar las actividades guiadas](#3-terminar-las-actividades-guiadas) y [4. ValoraDI, MiniDI y TodoDI](#4-valoradi-minidi-y-tododi) |
+| Jueves 3 | [2. Terminar las actividades guiadas](#2-terminar-las-actividades-guiadas) y [3. ValoraDI, MiniDI y TodoDI](#3-valoradi-minidi-y-tododi) |
 
-## 1. El simulacro
+## 1. El banco de preguntas
 
-El [simulacro](../../programacion/simulacro-P1-DI.md) tiene el tamaño y las reglas del examen: 25 preguntas, 1 hora y 30 minutos, y con 20 puntos se obtiene un 10.
+Las 25 primeras preguntas del banco son las del examen parcial, y las demás son del mismo tipo.
 
-1. Contestar las 25 preguntas en 1 hora y 30 minutos, en papel, antes de leer la respuesta que hay debajo de cada una.
-2. Corregir con las respuestas y contar los puntos: cada acierto de verdadero o falso suma 1 y cada error resta 0,5; cada pareja bien unida, 0,25.
-3. De cada fallo, leer su porqué y el apartado de los apuntes que cita.
-
-## 2. El banco de preguntas
-
-1. Contestar el [banco de preguntas sin las respuestas](../../programacion/banco-preguntas.md), unidad por unidad.
+1. Contestar el [banco de preguntas sin las respuestas](../../programacion/banco-preguntas.md), empezando por las 25 del examen parcial.
 2. Corregirlo con las [respuestas y su explicación](../../programacion/banco-preguntas-solucion.md).
-3. De cada fallo, leer el apartado de los apuntes que cita la explicación.
+3. De cada fallo, leer su explicación.
 
-## 3. Terminar las actividades guiadas
+## 2. Terminar las actividades guiadas
 
 Las actividades guiadas (A) se califican una vez terminadas, en el ordenador de cada estudiante: la mitad de la nota son las 12 comprobaciones de su rúbrica y la otra mitad, 4 preguntas sobre cómo está hecha ([rúbricas](../../programacion/1a-evaluacion.md#actividades-guiadas-a)). Con cada una, por orden:
 
@@ -34,7 +28,7 @@ Las actividades guiadas (A) se califican una vez terminadas, en el ordenador de 
 |---|---|
 | A1–A3 · Proyecto «Mejora tu BugTracker» | [1.ª parte, pasos 0 a 4](../../2026_11_02-06/actividades/proyecto-DI.md), [2.ª parte, pasos 5 a 11](../../2026_11_09-13/actividades/proyecto-DI.md) y [3.ª parte, pasos 12 a 16](../../2026_11_16-20/actividades/proyecto-DI.md) |
 
-## 4. ValoraDI, MiniDI y TodoDI
+## 3. ValoraDI, MiniDI y TodoDI
 
 Las aplicaciones de la [semana del 23 al 27](../../2026_11_23-27/actividades), que repasan y consolidan la evaluación. Por orden:
 

@@ -6,8 +6,8 @@ Materiales del módulo de **Desarrollo de interfaces (DI)**, con una carpeta por
 
 | Fecha | Qué cambia |
 |---|---|
-| 30 nov | Semana del 30 de noviembre al 4 de diciembre, de repaso y examen parcial: qué se hace en cada sesión para terminar las actividades guiadas y repasar con el simulacro y el banco de preguntas ([2026_11_30-12_04/actividades](2026_11_30-12_04/actividades)) |
-| 29 nov | Simulacro del examen parcial (P1), con las respuestas debajo de cada pregunta: 25 preguntas como las del examen ([programacion/simulacro-P1-DI.md](programacion/simulacro-P1-DI.md)) |
+| 4 dic | El banco de preguntas empieza con las 25 preguntas del examen parcial, y las demás son del mismo tipo. Sustituye al simulacro: [sin las respuestas](programacion/banco-preguntas.md) y [con las respuestas y su explicación](programacion/banco-preguntas-solucion.md) |
+| 30 nov | Semana del 30 de noviembre al 4 de diciembre, de repaso y examen parcial: qué se hace en cada sesión para terminar las actividades guiadas y repasar con el banco de preguntas ([2026_11_30-12_04/actividades](2026_11_30-12_04/actividades)) |
 | 29 nov | El banco de preguntas tiene preguntas nuevas de las herramientas (PySide6, PyQt6 y Tkinter), las hojas de estilo, PyInstaller y activar un botón según la selección ([programacion/banco-preguntas.md](programacion/banco-preguntas.md) y [con las respuestas](programacion/banco-preguntas-solucion.md)) |
 | 29 nov | Lo que se trabajó con Julia entra en el examen final (F), no en el examen parcial de esta semana ([repaso-julia/apuntes](repaso-julia/apuntes)) |
 | 27 nov | Los exámenes escritos (P y F) son de **verdadero o falso** (cada acierto suma 1, cada error resta 0,5 y en blanco vale 0; esa parte nunca baja de 0) y de **unir pares** (0,25 por pareja bien unida, sin restar), de 1 punto cada pregunta ([programacion/1a-evaluacion.md](programacion/1a-evaluacion.md#rúbricas)). Para practicar, un banco de 100 preguntas en ese formato, sin las respuestas y con ellas ([programacion/banco-preguntas.md](programacion/banco-preguntas.md)) |
