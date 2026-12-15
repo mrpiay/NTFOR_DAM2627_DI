@@ -6,16 +6,16 @@ Materiales del módulo de **Desarrollo de interfaces (DI)**, con una carpeta por
 
 | Fecha | Qué cambia |
 |---|---|
-| 4 dic | El banco de preguntas empieza con las 25 preguntas del examen parcial, y las demás son del mismo tipo. Sustituye al simulacro: [sin las respuestas](programacion/banco-preguntas.md) y [con las respuestas y su explicación](programacion/banco-preguntas-solucion.md) |
-| 30 nov | Semana del 30 de noviembre al 4 de diciembre, de repaso y examen parcial: qué se hace en cada sesión para terminar las actividades guiadas y repasar con el banco de preguntas ([2026_11_30-12_04/actividades](2026_11_30-12_04/actividades)) |
-| 29 nov | El banco de preguntas tiene preguntas nuevas de las herramientas (PySide6, PyQt6 y Tkinter), las hojas de estilo, PyInstaller y activar un botón según la selección ([programacion/banco-preguntas.md](programacion/banco-preguntas.md) y [con las respuestas](programacion/banco-preguntas-solucion.md)) |
-| 29 nov | Lo que se trabajó con Julia entra en el examen final (F), no en el examen parcial de esta semana ([repaso-julia/apuntes](repaso-julia/apuntes)) |
-| 27 nov | Los exámenes escritos (P y F) son de **verdadero o falso** (cada acierto suma 1, cada error resta 0,5 y en blanco vale 0; esa parte nunca baja de 0) y de **unir pares** (0,25 por pareja bien unida, sin restar), de 1 punto cada pregunta ([programacion/1a-evaluacion.md](programacion/1a-evaluacion.md#rúbricas)). Para practicar, un banco de 100 preguntas en ese formato, sin las respuestas y con ellas ([programacion/banco-preguntas.md](programacion/banco-preguntas.md)) |
-| 26 nov | El proyecto **TodoDI** terminado, para descargarlo y compararlo con el propio ([2026_11_23-27/actividades/TodoDI.zip](2026_11_23-27/actividades/TodoDI.zip)) |
-| 24 nov | El proyecto **ValoraDI** terminado, para descargarlo y compararlo con el propio ([2026_11_23-27/actividades/ValoraDI.zip](2026_11_23-27/actividades/ValoraDI.zip)) |
-| 23 nov | Soluciones del cuestionario C3 y el BugTracker completo ([2026_11_16-20/soluciones](2026_11_16-20/soluciones)) |
-| 17 nov | Las **actividades guiadas (A)** se califican, una vez terminadas, por su **nivel de implementación y comprensión**: la mitad de la nota es cuánto funciona o se ha completado y la otra mitad, cuánto se sabe explicar, con 4 preguntas sobre el diseño y la arquitectura del proyecto ([rúbricas](programacion/1a-evaluacion.md#rúbricas)) |
-| 17 nov | Soluciones de los cuestionarios C1 y C2 ([2026_11_02-06/soluciones](2026_11_02-06/soluciones) y [2026_11_09-13/soluciones](2026_11_09-13/soluciones)) |
+| 4&nbsp;dic | El banco de preguntas empieza con las 25 preguntas del examen parcial, y las demás son del mismo tipo. Sustituye al simulacro: [sin las respuestas](programacion/banco-preguntas.md) y [con las respuestas y su explicación](programacion/banco-preguntas-solucion.md) |
+| 30&nbsp;nov | Semana del 30 de noviembre al 4 de diciembre, de repaso y examen parcial: qué se hace en cada sesión para terminar las actividades guiadas y repasar con el banco de preguntas ([2026_11_30-12_04/actividades](2026_11_30-12_04/actividades)) |
+| 29&nbsp;nov | El banco de preguntas tiene preguntas nuevas de las herramientas (PySide6, PyQt6 y Tkinter), las hojas de estilo, PyInstaller y activar un botón según la selección ([programacion/banco-preguntas.md](programacion/banco-preguntas.md) y [con las respuestas](programacion/banco-preguntas-solucion.md)) |
+| 29&nbsp;nov | Lo que se trabajó con Julia entra en el examen final (F), no en el examen parcial de esta semana ([repaso-julia/apuntes](repaso-julia/apuntes)) |
+| 27&nbsp;nov | Los exámenes escritos (P y F) son de **verdadero o falso** (cada acierto suma 1, cada error resta 0,5 y en blanco vale 0; esa parte nunca baja de 0) y de **unir pares** (0,25 por pareja bien unida, sin restar), de 1 punto cada pregunta ([programacion/1a-evaluacion.md](programacion/1a-evaluacion.md#rúbricas)). Para practicar, un banco de 100 preguntas en ese formato, sin las respuestas y con ellas ([programacion/banco-preguntas.md](programacion/banco-preguntas.md)) |
+| 26&nbsp;nov | El proyecto **TodoDI** terminado, para descargarlo y compararlo con el propio ([2026_11_23-27/actividades/TodoDI.zip](2026_11_23-27/actividades/TodoDI.zip)) |
+| 24&nbsp;nov | El proyecto **ValoraDI** terminado, para descargarlo y compararlo con el propio ([2026_11_23-27/actividades/ValoraDI.zip](2026_11_23-27/actividades/ValoraDI.zip)) |
+| 23&nbsp;nov | Soluciones del cuestionario C3 y el BugTracker completo ([2026_11_16-20/soluciones](2026_11_16-20/soluciones)) |
+| 17&nbsp;nov | Las **actividades guiadas (A)** se califican, una vez terminadas, por su **nivel de implementación y comprensión**: la mitad de la nota es cuánto funciona o se ha completado y la otra mitad, cuánto se sabe explicar, con 4 preguntas sobre el diseño y la arquitectura del proyecto ([rúbricas](programacion/1a-evaluacion.md#rúbricas)) |
+| 17&nbsp;nov | Soluciones de los cuestionarios C1 y C2 ([2026_11_02-06/soluciones](2026_11_02-06/soluciones) y [2026_11_09-13/soluciones](2026_11_09-13/soluciones)) |
 
 ## Fechas importantes
 
@@ -23,10 +23,10 @@ Todas las semanas con apuntes o actividades guiadas nuevas hay un cuestionario (
 
 | Fecha | Qué |
 |---|---|
-| Lunes 16 de noviembre, 23:59 | Entrega en Teams de los cuestionarios C1 y C2 (semanas del 2 al 6 y del 9 al 13), en una sola tarea |
-| Martes 17 de noviembre | Se publican las soluciones de C1 y C2 y la 2.ª parte de la actividad guiada «Mejora tu BugTracker» terminada |
-| Miércoles 2 de diciembre (11:00 y 12:10) | **P1** · examen parcial, en papel: todo lo de la 1ª evaluación que no evaluó Julia |
-| Jueves 10 de diciembre (08:30 y 09:20) | **F** · examen final de la 1ª evaluación |
+| Lunes&nbsp;16&nbsp;de&nbsp;noviembre,&nbsp;23:59 | Entrega en Teams de los cuestionarios C1 y C2 (semanas del 2 al 6 y del 9 al 13), en una sola tarea |
+| Martes&nbsp;17&nbsp;de&nbsp;noviembre | Se publican las soluciones de C1 y C2 y la 2.ª parte de la actividad guiada «Mejora tu BugTracker» terminada |
+| Miércoles&nbsp;2&nbsp;de&nbsp;diciembre (11:00&nbsp;y&nbsp;12:10) | **P1** · examen parcial, en papel: todo lo de la 1ª evaluación que no evaluó Julia |
+| Jueves&nbsp;10&nbsp;de&nbsp;diciembre (08:30&nbsp;y&nbsp;09:20) | **F** · examen final de la 1ª evaluación |
 
 ## Programación
 
@@ -50,11 +50,11 @@ Junto a cada archivo, GitHub muestra cuándo cambió por última vez y qué se c
 | Semana | Actividades | Apuntes | Cuestionario | Soluciones |
 |---|---|---|---|---|
 | Repaso Julia | — | [apuntes](repaso-julia/apuntes) | — | — |
-| Del 2 al 6 de noviembre | [actividades](2026_11_02-06/actividades) | [apuntes](2026_11_02-06/apuntes) | [cuestionario](2026_11_02-06/cuestionario.md) | [soluciones](2026_11_02-06/soluciones) |
-| Del 9 al 13 de noviembre | [actividades](2026_11_09-13/actividades) | [apuntes](2026_11_09-13/apuntes) | [cuestionario](2026_11_09-13/cuestionario.md) | [soluciones](2026_11_09-13/soluciones) |
-| Del 16 al 20 de noviembre | [actividades](2026_11_16-20/actividades) | [apuntes](2026_11_16-20/apuntes) | [cuestionario](2026_11_16-20/cuestionario.md) | [soluciones](2026_11_16-20/soluciones) |
-| Del 23 al 27 de noviembre | [actividades](2026_11_23-27/actividades) | — | — | — |
-| Del 30 de noviembre al 4 de diciembre | [actividades](2026_11_30-12_04/actividades) | — | — | — |
+| Del&nbsp;2&nbsp;al&nbsp;6&nbsp;de&nbsp;noviembre | [actividades](2026_11_02-06/actividades) | [apuntes](2026_11_02-06/apuntes) | [cuestionario](2026_11_02-06/cuestionario.md) | [soluciones](2026_11_02-06/soluciones) |
+| Del&nbsp;9&nbsp;al&nbsp;13&nbsp;de&nbsp;noviembre | [actividades](2026_11_09-13/actividades) | [apuntes](2026_11_09-13/apuntes) | [cuestionario](2026_11_09-13/cuestionario.md) | [soluciones](2026_11_09-13/soluciones) |
+| Del&nbsp;16&nbsp;al&nbsp;20&nbsp;de&nbsp;noviembre | [actividades](2026_11_16-20/actividades) | [apuntes](2026_11_16-20/apuntes) | [cuestionario](2026_11_16-20/cuestionario.md) | [soluciones](2026_11_16-20/soluciones) |
+| Del&nbsp;23&nbsp;al&nbsp;27&nbsp;de&nbsp;noviembre | [actividades](2026_11_23-27/actividades) | — | — | — |
+| Del&nbsp;30&nbsp;de&nbsp;noviembre&nbsp;al&nbsp;4&nbsp;de&nbsp;diciembre | [actividades](2026_11_30-12_04/actividades) | — | — | — |
 
 ## Cómo usar los materiales
 

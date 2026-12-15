@@ -4,9 +4,9 @@ Semana del examen parcial **P1**, el miércoles 2, en papel, con todo lo de la 1
 
 | Cuándo | Qué se hace |
 |---|---|
-| Martes 1 | [1. El banco de preguntas](#1-el-banco-de-preguntas) |
-| Miércoles 2 (11:00 y 12:10) | Examen parcial **P1** |
-| Jueves 3 | [2. Terminar las actividades guiadas](#2-terminar-las-actividades-guiadas) y [3. ValoraDI, MiniDI y TodoDI](#3-valoradi-minidi-y-tododi) |
+| Martes&nbsp;1 | [1. El banco de preguntas](#1-el-banco-de-preguntas) |
+| Miércoles&nbsp;2 (11:00&nbsp;y&nbsp;12:10) | Examen parcial **P1** |
+| Jueves&nbsp;3 | [2. Terminar las actividades guiadas](#2-terminar-las-actividades-guiadas) y [3. ValoraDI, MiniDI y TodoDI](#3-valoradi-minidi-y-tododi) |
 
 ## 1. El banco de preguntas
 

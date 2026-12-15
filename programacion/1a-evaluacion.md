@@ -14,7 +14,7 @@ Porcentajes sobre la nota de la evaluación: entre todas las partes suman 100 %.
 |---|---|---|
 | **P** · exámenes parciales | 40 % | Lo evaluado por Julia: «TRABAJO UD1» (Julia) 5,4 %, «Bloc Notas» (Julia) 3,5 %, «Wireframe» (Julia) 1 %, «Accesibilidad» (Julia) 0,5 %<br>P1 · mié 2 dic: 29,7 % |
 | **A** · actividades guiadas | 20 % | 3 actividades, 6,7 % cada una. Nivel de implementación (50 %) y de comprensión (50 %) |
-| **F** · examen final | 30 % | jue 10 dic |
+| **F** · examen final | 30 % | jue&nbsp;10&nbsp;dic |
 | **R** · autoevaluación | 10 % | Una sola, la semana del examen final: una tarea de Teams con la [plantilla de autoevaluación](autoeval1_di.xlsx) |
 | **C** · cuestionarios | — | 3 cuestionarios. No tienen nota propia, pero su entrega es obligatoria: sin todos ellos entregados, la R es un 0 |
 
@@ -125,14 +125,14 @@ La autoevaluación (R) se hace una sola vez, la semana del examen final, con la 
 
 | Semana | Qué se trabaja | Cómo se evalúa | Exámenes |
 |---|---|---|---|
-| Antes del 2 nov<br>[repaso Julia](../repaso-julia/apuntes) | Lo evaluado por Julia | «TRABAJO UD1» (Julia) (5,4 %), «Bloc Notas» (Julia) (3,5 %), «Wireframe» (Julia) (1 %), «Accesibilidad» (Julia) (0,5 %) | — |
-| [2–6 nov](../2026_11_02-06)<br>[apuntes](../2026_11_02-06/apuntes) · [actividades](../2026_11_02-06/actividades) | UD1 · Estándares de usabilidad y accesibilidad<br>UD1 · Menús, acciones, distribución y elección de controles<br>UD1 · Aspecto y mensajes<br>UD1 · Pruebas de usabilidad y accesibilidad<br>UD2 · Herramientas y librerías; importancia de los estándares<br>UD2 · Qt Designer, propiedades, código generado, datos y la aplicación completa<br>UD2 · Acciones asociadas a eventos<br>UD2 · Menús, acciones, aspecto y mensajes | A1 (6,7 %), C1 | — |
-| [9–13 nov](../2026_11_09-13)<br>[apuntes](../2026_11_09-13/apuntes) · [actividades](../2026_11_09-13/actividades) | UD1 · Pruebas de usabilidad y accesibilidad<br>UD3 · Componente reutilizable: propiedades, señales, pruebas, persistencia, documentación y empaquetado<br>UD4 · Interfaces naturales: reflexión (paso 8 del BugTracker) | A2 (6,7 %), C2 | — |
-| [16–20 nov](../2026_11_16-20)<br>[apuntes](../2026_11_16-20/apuntes) · [actividades](../2026_11_16-20/actividades) | UD2 · Datos: contar las incidencias por estado con SQL (GROUP BY) y mostrarlo en la ventana<br>UD3 · El componente en Qt Designer (Promote to)<br>UD4 · Tipos de interfaces naturales y herramientas de aprendizaje automático: la teoría<br>UD4 · Gestos de la mano en el BugTracker (MediaPipe); la voz, en teoría<br>UD4 · Detección del cuerpo y realidad aumentada: la teoría<br>UD4 · Manual de usuario y pruebas de integración y de regresión: la teoría | A3 (6,7 %), C3 | — |
-| [23–27 nov](../2026_11_23-27)<br>[actividades](../2026_11_23-27/actividades) | Repaso y consolidación: ValoraDI, explorada; MiniDI, la primera aplicación hecha desde cero, línea a línea; y TodoDI, que la convierte paso a paso en una lista de tareas (un botón, la lista, SQLite, eliminar, una hoja de estilo y la inyección SQL) | — | — |
-| [30 nov–4 dic](../2026_11_30-12_04)<br>[actividades](../2026_11_30-12_04/actividades) | Repaso (mar 1 y jue 3) | — | **P1** (29,7 %), mié 2 dic |
-| 7–11 dic | Repaso (mié 9) | R (10 %) | **F** (30 %), jue 10 dic |
-| 14–18 dic | UD5 · Generación de informes | Cierre de la 1ª evaluación · jue 17 | — |
+| Antes&nbsp;del&nbsp;2&nbsp;nov<br>[repaso&nbsp;Julia](../repaso-julia/apuntes) | Lo evaluado por Julia | «TRABAJO UD1» (Julia) (5,4 %), «Bloc Notas» (Julia) (3,5 %), «Wireframe» (Julia) (1 %), «Accesibilidad» (Julia) (0,5 %) | — |
+| [2–6&nbsp;nov](../2026_11_02-06)<br>[apuntes](../2026_11_02-06/apuntes)&nbsp;·&nbsp;[actividades](../2026_11_02-06/actividades) | UD1 · Estándares de usabilidad y accesibilidad<br>UD1 · Menús, acciones, distribución y elección de controles<br>UD1 · Aspecto y mensajes<br>UD1 · Pruebas de usabilidad y accesibilidad<br>UD2 · Herramientas y librerías; importancia de los estándares<br>UD2 · Qt Designer, propiedades, código generado, datos y la aplicación completa<br>UD2 · Acciones asociadas a eventos<br>UD2 · Menús, acciones, aspecto y mensajes | A1 (6,7 %), C1 | — |
+| [9–13&nbsp;nov](../2026_11_09-13)<br>[apuntes](../2026_11_09-13/apuntes)&nbsp;·&nbsp;[actividades](../2026_11_09-13/actividades) | UD1 · Pruebas de usabilidad y accesibilidad<br>UD3 · Componente reutilizable: propiedades, señales, pruebas, persistencia, documentación y empaquetado<br>UD4 · Interfaces naturales: reflexión (paso 8 del BugTracker) | A2 (6,7 %), C2 | — |
+| [16–20&nbsp;nov](../2026_11_16-20)<br>[apuntes](../2026_11_16-20/apuntes)&nbsp;·&nbsp;[actividades](../2026_11_16-20/actividades) | UD2 · Datos: contar las incidencias por estado con SQL (GROUP BY) y mostrarlo en la ventana<br>UD3 · El componente en Qt Designer (Promote to)<br>UD4 · Tipos de interfaces naturales y herramientas de aprendizaje automático: la teoría<br>UD4 · Gestos de la mano en el BugTracker (MediaPipe); la voz, en teoría<br>UD4 · Detección del cuerpo y realidad aumentada: la teoría<br>UD4 · Manual de usuario y pruebas de integración y de regresión: la teoría | A3 (6,7 %), C3 | — |
+| [23–27&nbsp;nov](../2026_11_23-27)<br>[actividades](../2026_11_23-27/actividades) | Repaso y consolidación: ValoraDI, explorada; MiniDI, la primera aplicación hecha desde cero, línea a línea; y TodoDI, que la convierte paso a paso en una lista de tareas (un botón, la lista, SQLite, eliminar, una hoja de estilo y la inyección SQL) | — | — |
+| [30&nbsp;nov–4&nbsp;dic](../2026_11_30-12_04)<br>[actividades](../2026_11_30-12_04/actividades) | Repaso (mar 1 y jue 3) | — | **P1** (29,7&nbsp;%),&nbsp;mié&nbsp;2&nbsp;dic |
+| 7–11&nbsp;dic | Repaso (mié 9) | R (10 %) | **F** (30&nbsp;%),&nbsp;jue&nbsp;10&nbsp;dic |
+| 14–18&nbsp;dic | UD5 · Generación de informes | Cierre de la 1ª evaluación · jue 17 | — |
 
 ## Notas
 
