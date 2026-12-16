@@ -135,7 +135,7 @@ El componente no sabe quién lo escucha. Por eso sirve en cualquier ventana.
 
 ## Paso 4 · El total
 
-Debajo de los tres botones, una etiqueta: `Total: 0`.
+En `ventana.py`, volver a poner los tres `BotonContador` en lugar de `luz`, sin `mostrar`. Debajo, una etiqueta: `Total: 0`.
 
 1. Añadir a `BotonContador` una señal, `contado`, que avise con cada clic y lleve la cuenta de ese botón.
 2. En la ventana, conectar la señal de los tres botones con el mismo método, que pone en la etiqueta la suma de los tres.
