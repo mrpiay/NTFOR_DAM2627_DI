@@ -132,7 +132,7 @@ La autoevaluación (R) se hace una sola vez, la semana del examen final, con la 
 | [23–27&nbsp;nov](../2026_11_23-27)<br>[actividades](../2026_11_23-27/actividades) | Repaso y consolidación: ValoraDI, explorada; MiniDI, la primera aplicación hecha desde cero, línea a línea; y TodoDI, que la convierte paso a paso en una lista de tareas (un botón, la lista, SQLite, eliminar, una hoja de estilo y la inyección SQL) | — | — |
 | [30&nbsp;nov–4&nbsp;dic](../2026_11_30-12_04)<br>[actividades](../2026_11_30-12_04/actividades) | Repaso (mar 1 y jue 3) | — | **P1** (29,7&nbsp;%),&nbsp;mié&nbsp;2&nbsp;dic |
 | 7–11&nbsp;dic | Repaso (mié 9) | R (10 %) | **F** (30&nbsp;%),&nbsp;jue&nbsp;10&nbsp;dic |
-| 14–18&nbsp;dic | UD5 · Generación de informes | Cierre de la 1ª evaluación · jue 17 | — |
+| [14–18&nbsp;dic](../2026_12_14-18)<br>[actividades](../2026_12_14-18/actividades) | Revisión de proyectos y autoevaluación (mar 15)<br>UD3 · Un componente propio: crearlo por herencia y avisar con una señal (entra en la 2ª evaluación) | Cierre de la 1ª evaluación · jue 17 | — |
 
 ## Notas
 

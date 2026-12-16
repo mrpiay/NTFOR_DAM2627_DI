@@ -6,6 +6,7 @@ Materiales del módulo de **Desarrollo de interfaces (DI)**, con una carpeta por
 
 | Fecha | Qué cambia |
 |---|---|
+| 16&nbsp;dic | Semana del 14 al 18 de diciembre: crear un control propio con PySide6, un botón que cuenta sus clics, y usarlo en una ventana ([2026_12_14-18/actividades](2026_12_14-18/actividades)) |
 | 4&nbsp;dic | El banco de preguntas empieza con las 25 preguntas del examen parcial, y las demás son del mismo tipo. Sustituye al simulacro: [sin las respuestas](programacion/banco-preguntas.md) y [con las respuestas y su explicación](programacion/banco-preguntas-solucion.md) |
 | 30&nbsp;nov | Semana del 30 de noviembre al 4 de diciembre, de repaso y examen parcial: qué se hace en cada sesión para terminar las actividades guiadas y repasar con el banco de preguntas ([2026_11_30-12_04/actividades](2026_11_30-12_04/actividades)) |
 | 29&nbsp;nov | El banco de preguntas tiene preguntas nuevas de las herramientas (PySide6, PyQt6 y Tkinter), las hojas de estilo, PyInstaller y activar un botón según la selección ([programacion/banco-preguntas.md](programacion/banco-preguntas.md) y [con las respuestas](programacion/banco-preguntas-solucion.md)) |
@@ -15,7 +16,6 @@ Materiales del módulo de **Desarrollo de interfaces (DI)**, con una carpeta por
 | 24&nbsp;nov | El proyecto **ValoraDI** terminado, para descargarlo y compararlo con el propio ([2026_11_23-27/actividades/ValoraDI.zip](2026_11_23-27/actividades/ValoraDI.zip)) |
 | 23&nbsp;nov | Soluciones del cuestionario C3 y el BugTracker completo ([2026_11_16-20/soluciones](2026_11_16-20/soluciones)) |
 | 17&nbsp;nov | Las **actividades guiadas (A)** se califican, una vez terminadas, por su **nivel de implementación y comprensión**: la mitad de la nota es cuánto funciona o se ha completado y la otra mitad, cuánto se sabe explicar, con 4 preguntas sobre el diseño y la arquitectura del proyecto ([rúbricas](programacion/1a-evaluacion.md#rúbricas)) |
-| 17&nbsp;nov | Soluciones de los cuestionarios C1 y C2 ([2026_11_02-06/soluciones](2026_11_02-06/soluciones) y [2026_11_09-13/soluciones](2026_11_09-13/soluciones)) |
 
 ## Fechas importantes
 
@@ -55,6 +55,7 @@ Junto a cada archivo, GitHub muestra cuándo cambió por última vez y qué se c
 | Del&nbsp;16&nbsp;al&nbsp;20&nbsp;de&nbsp;noviembre | [actividades](2026_11_16-20/actividades) | [apuntes](2026_11_16-20/apuntes) | [cuestionario](2026_11_16-20/cuestionario.md) | [soluciones](2026_11_16-20/soluciones) |
 | Del&nbsp;23&nbsp;al&nbsp;27&nbsp;de&nbsp;noviembre | [actividades](2026_11_23-27/actividades) | — | — | — |
 | Del&nbsp;30&nbsp;de&nbsp;noviembre&nbsp;al&nbsp;4&nbsp;de&nbsp;diciembre | [actividades](2026_11_30-12_04/actividades) | — | — | — |
+| Del&nbsp;14&nbsp;al&nbsp;18&nbsp;de&nbsp;diciembre | [actividades](2026_12_14-18/actividades) | — | — | — |
 
 ## Cómo usar los materiales
 
