@@ -110,9 +110,23 @@ El botón de Qt avisa con `clicked`. Un componente puede tener sus propias seña
 | En `cambiar`, al final | `self.cambiado.emit(self.encendido)` | **Emitirla**: avisar, con el dato |
 | En la ventana | `luz.cambiado.connect(self.mostrar)` | **Conectarla** con el método que la recibe |
 
-`Signal` se importa de `PySide6.QtCore`. En la ventana, el método recibe el dato:
+`Signal` se importa de `PySide6.QtCore`. En `ventana.py`, el botón se guarda en una variable, `luz`, para conectar su señal, y el método `mostrar` recibe el dato:
 
 ```python
+from PySide6.QtWidgets import QVBoxLayout, QWidget
+
+from boton_luz import BotonLuz
+
+
+class Ventana(QWidget):
+    def __init__(self):
+        super().__init__()
+        self.setWindowTitle("Componentes")
+        capa = QVBoxLayout(self)
+        luz = BotonLuz()
+        luz.cambiado.connect(self.mostrar)
+        capa.addWidget(luz)
+
     def mostrar(self, encendido):
         print(encendido)
 ```
