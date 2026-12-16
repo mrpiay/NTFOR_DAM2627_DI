@@ -359,6 +359,29 @@ pyinstaller --onefile --windowed --name aforo main.py
 
 **Comprueba que…** la ventana es la misma que en Windows y que en `dist` hay un archivo `aforo`, sin `.exe`.
 
+### ¿Dónde se guarda la cuenta?
+
+En `contador.py`, el archivo se indica solo con su nombre, `"aforo.ini"`. Como no dice en qué carpeta, se usa la **carpeta actual**: la que tiene abierta la terminal al arrancar el programa, la que muestra `pwd`. No es la carpeta donde está el ejecutable.
+
+| Carpeta actual | Se abre con | La cuenta se guarda en |
+|---|---|---|
+| `~/dam2627/di/aforo` | `./dist/aforo` | `~/dam2627/di/aforo/aforo.ini` |
+| `~/dam2627/di/aforo/dist` | `./aforo` | `~/dam2627/di/aforo/dist/aforo.ini` |
+
+Son dos archivos distintos, cada uno con su cuenta. Para verlo:
+
+```bash
+cd ~/dam2627/di/aforo
+./dist/aforo
+cat aforo.ini
+cd dist
+./aforo
+```
+
+La primera vez se cuentan 3 personas y se cierra con `Esc`: `cat` muestra `personas=3`. La segunda empieza en 0, porque en `dist` todavía no hay ningún `aforo.ini`.
+
+En Windows, con doble clic, la carpeta actual es la del propio `.exe`: por eso `aforo.ini` aparece a su lado.
+
 ## Con un sensor en la puerta
 
 Un sensor conectado a una placa Arduino envía una línea de texto por el puerto serie cada vez que pasa alguien. La biblioteca se instala con `pip install pyserial`:
