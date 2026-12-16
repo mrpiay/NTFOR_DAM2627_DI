@@ -205,21 +205,33 @@ ventana.showFullScreen()
 app.exec()
 ```
 
-2. `ventana.py` queda así:
+2. Los estilos van en un archivo nuevo, `estilos.py`. La ventana dice qué hay y este archivo, cómo se ve, igual que HTML y CSS:
+
+```python
+COLOR_LIBRE = "#1B5E20"      # verde
+COLOR_COMPLETO = "#B00020"   # rojo
+
+VENTANA = """
+    * { font-size: 48px; padding: 12px }
+    QPushButton { color: white; border-radius: 12px }
+    QPushButton:disabled { background: #BDBDBD; color: #616161 }
+    #entra:enabled { background: #0D47A1 }
+    #sale:enabled { background: #E65100 }
+"""
+```
+
+3. `ventana.py` queda así:
 
 ```python
 from PySide6.QtCore import Qt
 from PySide6.QtGui import QShortcut
 from PySide6.QtWidgets import QHBoxLayout, QLabel, QPushButton, QVBoxLayout, QWidget
 
+import estilos
 from contador import Contador
 
 LOCAL = "Mi local"
 MAXIMO = 5
-COLOR_LIBRE = "#1B5E20"      # verde
-COLOR_COMPLETO = "#B00020"   # rojo
-COLOR_ENTRA = "#0D47A1"      # azul
-COLOR_SALE = "#E65100"       # naranja
 
 
 class Ventana(QWidget):
@@ -231,18 +243,14 @@ class Ventana(QWidget):
         self.estado = QLabel()
         self.estado.setAlignment(Qt.AlignmentFlag.AlignCenter)
         self.entra = QPushButton("Entra")
+        self.entra.setObjectName("entra")
         self.sale = QPushButton("Sale")
+        self.sale.setObjectName("sale")
         self.entra.clicked.connect(self.entrar)
         self.sale.clicked.connect(self.salir)
         self.contador.cambiado.connect(self.actualizar)
 
-        self.setStyleSheet("""
-            * { font-size: 48px; padding: 12px }
-            QPushButton { color: white; border-radius: 12px }
-            QPushButton:disabled { background: #BDBDBD; color: #616161 }
-        """)
-        self.entra.setStyleSheet(f"QPushButton:enabled {{ background: {COLOR_ENTRA} }}")
-        self.sale.setStyleSheet(f"QPushButton:enabled {{ background: {COLOR_SALE} }}")
+        self.setStyleSheet(estilos.VENTANA)
         QShortcut("Esc", self, self.close)
 
         fila = QHBoxLayout()
@@ -270,7 +278,7 @@ class Ventana(QWidget):
         self.entra.setEnabled(not completo)
         self.sale.setEnabled(personas > 0)
         self.estado.setText("Completo" if completo else f"Plazas libres: {MAXIMO - personas}")
-        color = COLOR_COMPLETO if completo else COLOR_LIBRE
+        color = estilos.COLOR_COMPLETO if completo else estilos.COLOR_LIBRE
         letra = self.contador.height()
         self.contador.setStyleSheet(f"background: {color}; color: white; font: {letra}px Arial")
 ```
@@ -281,8 +289,10 @@ class Ventana(QWidget):
 | `letra = self.contador.height()` | La letra mide lo mismo que el panel: el número lo llena en cualquier pantalla |
 | `font: {letra}px Arial` | El tamaño y el tipo de letra. Con Arial, el número queda centrado |
 | `self.contador.setMinimumSize(1, 1)` | Sin esto, el hueco que pide una letra tan grande sacaría los botones de la pantalla |
-| `self.setStyleSheet("""…""")` | La hoja de estilo de la ventana: letra grande, botones redondeados y, si están desactivados, en gris |
-| `QPushButton:enabled {{ … }}` | El color de cada botón, solo mientras se puede pulsar. Las llaves van dobles porque el texto es una f-string |
+| `setObjectName("entra")` | Le pone nombre al botón, como el `id` de HTML |
+| `#entra:enabled { … }` | En `estilos.py`: el color del botón con ese nombre, solo mientras se puede pulsar |
+| `self.setStyleSheet(estilos.VENTANA)` | Aplica los estilos a la ventana y a todo lo que contiene |
+| `estilos.COLOR_LIBRE` | El color y el tamaño del número se ponen en `actualizar`, porque cambian con el programa en marcha |
 | `QShortcut("Esc", self, self.close)` | A pantalla completa no hay botón de cerrar: se sale con la tecla `Esc` |
 | `capa.addWidget(self.contador, 1)` | El contador se queda con todo el espacio que sobra |
 
