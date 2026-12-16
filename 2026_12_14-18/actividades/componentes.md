@@ -130,21 +130,15 @@ Debajo de los tres botones, una etiqueta: `Total: 0`.
 
 **Comprueba que…** con 2 clics en el primero y 3 en el segundo, sale `Total: 5`.
 
-## Ejercicio final · Un componente propio
+## Ejercicio final · La cuenta atrás
 
-Crear un componente distinto, en su propio archivo, y usarlo dos veces en una ventana. Tiene que:
+En `cuenta_atras.py`, crear `CuentaAtras`: un botón que empieza en `Quedan: 5` y resta 1 con cada clic.
 
-- heredar de un control de Qt;
-- tener un dato propio;
-- avisar a la ventana con una señal propia, y que la ventana haga algo al recibirla.
+1. Al llegar a 0, el botón se desactiva con `self.setEnabled(False)` y avisa con una señal propia, `terminado`. La señal no lleva ningún dato: se declara con `Signal()` y se emite con `emit()`.
+2. En la ventana, debajo del total, poner dos `CuentaAtras` y una etiqueta: `En marcha`.
+3. Conectar la señal de los dos con un mismo método, que cambia la etiqueta a `Una cuenta ha terminado`.
 
-Algunas ideas:
-
-| Componente | Hereda de | Qué hace |
-|---|---|---|
-| Semáforo | `QPushButton` | Con cada clic pasa a `Rojo`, `Verde`, `Ámbar` |
-| Caja con límite | `QLineEdit` | Avisa cuando se llega a 10 caracteres |
-| Cuenta atrás | `QPushButton` | Empieza en 5, baja con cada clic y avisa al llegar a 0 |
+**Comprueba que…** la etiqueta cambia con el quinto clic de un botón, no antes, y que el otro sigue en `Quedan: 5`.
 
 ## Para explicar con la ventana delante
 
