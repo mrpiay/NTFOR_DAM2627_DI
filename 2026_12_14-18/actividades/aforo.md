@@ -4,6 +4,17 @@ Un programa para quien controla la entrada de una tienda, un gimnasio o una sala
 
 El contador es un **componente** propio: hereda de `QLabel`, recuerda la cuenta y avisa con una señal.
 
+**¿Por qué un `.exe` y no una web?** Una web vive dentro del navegador, que la aísla del equipo. Un `.exe` es un programa más del equipo: puede controlar aparatos de entrada (un sensor) y de salida (una impresora, un torno) de forma automática, sin que nadie tenga que intervenir. Es una ventaja en un puesto fijo como la puerta de un local:
+
+| Situación | Con una web | Con Qt y un `.exe` |
+|---|---|---|
+| Un&nbsp;sensor&nbsp;cuenta&nbsp;a&nbsp;quien&nbsp;entra | Depende del navegador y hay que dar permiso | Se lee directamente, con `pyserial` |
+| Cada&nbsp;entrada&nbsp;imprime&nbsp;un&nbsp;tique | Se abre la ventana de impresión y hay que confirmar cada vez | Al pulsar «Entra», el papel sale sin confirmar nada, con `python-escpos` |
+| Se&nbsp;corta&nbsp;internet | No carga, si no se ha preparado para ello | Sigue contando |
+| Se&nbsp;borran&nbsp;los&nbsp;datos&nbsp;del&nbsp;navegador | Se pierde la cuenta guardada en él | La cuenta está en un archivo, `aforo.ini` |
+
+Al final de la guía está el ejemplo del sensor.
+
 ## Paso 1 · Crear el proyecto
 
 En la terminal:
@@ -310,3 +321,72 @@ pyinstaller --onefile --windowed --name aforo main.py
 3. Copiar `aforo.exe` a una carpeta vacía, fuera del proyecto, y abrirlo con doble clic. La primera vez tarda unos segundos.
 
 **Comprueba que…** funciona sin VS Code, y que `aforo.ini` aparece al lado del `.exe`.
+
+## Paso 6 · El mismo código en Linux
+
+El código sirve para Windows, Linux y Mac, pero el `.exe` solo funciona en Windows. `pyinstaller` mete dentro el Python y el Qt del sistema donde se ejecuta, así que el ejecutable se crea una vez en cada sistema. Aquí se crea el de Linux, con WSL.
+
+1. Abrir la terminal de Ubuntu e instalar `venv`, para poder crear el entorno de Python:
+
+```bash
+sudo apt update
+sudo apt install python3-venv
+```
+
+2. Copiar el proyecto, sin cambiar ni una línea:
+
+```bash
+mkdir -p ~/dam2627/di/aforo
+cd ~/dam2627/di/aforo
+cp /mnt/c/dam2627/di/aforo/*.py /mnt/c/dam2627/di/aforo/requirements.txt .
+```
+
+3. Crear el entorno y abrir el programa. Se cierra con `Esc`:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python main.py
+```
+
+4. Crear el ejecutable y abrirlo:
+
+```bash
+pyinstaller --onefile --windowed --name aforo main.py
+./dist/aforo
+```
+
+**Comprueba que…** la ventana es la misma que en Windows y que en `dist` hay un archivo `aforo`, sin `.exe`.
+
+## Con un sensor en la puerta
+
+Un sensor conectado a una placa Arduino envía una línea de texto por el puerto serie cada vez que pasa alguien. La biblioteca se instala con `pip install pyserial`:
+
+```python
+import serial
+
+puerto = serial.Serial("COM3", 9600)
+while True:
+    puerto.readline()
+    print("Ha entrado una persona")
+```
+
+| Línea | Qué hace |
+|---|---|
+| `serial.Serial("COM3", 9600)` | Abre el puerto donde está la placa, a la velocidad que usa la placa |
+| `puerto.readline()` | Espera hasta que llega una línea |
+
+Este ejemplo necesita la placa conectada. En el contador, en lugar del `print` se llamaría a `sumar(1)`, el mismo método que usa el botón «Entra»: el componente no cambia, solo quién lo avisa.
+
+## Dónde y cuándo se usa Qt
+
+Qt se usa sobre todo en equipos con aparatos conectados y en programas que exigen mucho al equipo: paneles de máquinas, equipos médicos, pantallas de coches y programas como VLC (vídeo), OBS Studio (grabación y directos) o Telegram Desktop. Calibre (libros electrónicos) y Anki (tarjetas de estudio) están hechos con Python y Qt, como este contador.
+
+Conviene cuando el programa está en un puesto fijo, controla aparatos, tiene que seguir sin internet o necesita rendimiento. El código se escribe una vez y se empaqueta en cada sistema:
+
+| Se empaqueta en | Resultado |
+|---|---|
+| Windows | `aforo.exe` |
+| Linux | `aforo` |
+| Mac | `aforo.app` |
